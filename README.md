@@ -60,6 +60,7 @@ An opinionated list of awesome tools and ressources to be utilized in the worldb
 - [Medieval Fantasy City Generator by watabou](https://watabou.itch.io/medieval-fantasy-city-generator)
 - [Generating fantasy maps](https://mewo2.com/notes/terrain/)
 - [Planet Map Generator](https://topps.diku.dk/torbenm/maps.msp)
+- [FantasyGen - AI fantasy map generator](https://fantasygen.net/)
 
 ## World Generation - Standalone Softare
 > Worldmap Generation as standalone software.
