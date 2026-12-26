@@ -81,6 +81,9 @@ An opinionated list of awesome tools and ressources to be utilized in the worldb
 - Krita
 	- Krita is a professional FREE and open source painting program.
 	- [Krita \| Digital Painting. Creative Freedom.](https://krita.org/en/)
+- Make a Crest
+	- Design heraldic emblems for fictional houses and export transparent PNGs for non-commercial maps and handouts.
+	- [Fantasy Coat of Arms Maker](https://makeacrest.com/fantasy-coat-of-arms-maker)
 
 ## Blogs, Wikis and Channels
 > I learned a ton of useful stuff from these folks.
