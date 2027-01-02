@@ -56,6 +56,7 @@ An opinionated list of awesome tools and ressources to be utilized in the worldb
 > Worldmap Generation in your browser.
 
 - [Azgaar's Fantasy Map Generator v1.97.05](https://azgaar.github.io/Fantasy-Map-Generator/)
+- [Fantasy Map Generator](https://fantasymapgenerator.online/) - Free browser generator for world, continent, island and archipelago fantasy maps. Pick a seed and style, then download a PNG.
 - [Planet Map Generator](https://topps.diku.dk/torbenm/maps.msp)
 - [Medieval Fantasy City Generator by watabou](https://watabou.itch.io/medieval-fantasy-city-generator)
 - [Generating fantasy maps](https://mewo2.com/notes/terrain/)
